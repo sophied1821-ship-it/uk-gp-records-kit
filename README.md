@@ -34,7 +34,5 @@ Each test record had 5 hidden traps (changed dose, past medication, resolved dia
 Version 1 of the prompt missed the dose change. I added one rule, "the latest entry is current", and version 2 scored 5/5. 
 I made the same dose slip by hand. So the process pairs every draft, human or AI, with a check against the source.
 
-## Next steps at Everlab
-- Agree with the clinical lead which records are needed, and add that list to the prompt
-- Track which practices are slowest and call them first
-- Extend to Wales and Scotland, where NHS records work differently
+How I built this
+I used Claude to draft the SOP, templates, script and test records, the way I'd use AI on the job. My part: setting up and running the tracker and automation, timing every before and after, scoring the AI against the traps, spotting the dose error, choosing the fix and re-testing, and designing the fair comparison. All numbers are my own measurements.
