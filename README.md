@@ -9,6 +9,8 @@ Claude (AI) drafted the SOP, templates, script, prompts and test records, and he
 I set up and ran the tracker and automation, timed every before and after, wrote a summary by hand for comparison, and checked every AI summary line by line against the source.
 When my first timing had nothing to compare against, I asked for a fair test, so we used two different records of equal difficulty.
 
+AI testing log: 8 fictional records, 40 hidden traps. 40/40 handled, 1 minor inconsistency between runs. Marked by Claude against an answer key; I spot-checked records D and H.
+
 ## What's in it
 - [SOP.md](SOP.md): NHS App route (fast) and GP request route (fallback)
 - [uk-gp-records-tracker.xlsx](uk-gp-records-tracker.xlsx): flags who needs consent, chasing or escalation
